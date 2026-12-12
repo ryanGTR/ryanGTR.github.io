@@ -1,0 +1,26 @@
+{%- if page.series -%}
+{%- assign sp = site.posts | where: "series", page.series | reverse -%}
+{%- for p in sp -%}{%- if p.url == page.url -%}{%- assign cur = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+<nav class="series-nav" aria-label="同系列文章">
+  <p class="series-nav-title">📚 本系列：<strong>{{ page.series }}</strong>（第 {{ cur | plus: 1 }} 篇，共 {{ sp.size }} 篇）</p>
+  <p class="series-nav-step">
+    {%- if cur > 0 -%}{%- assign prev_i = cur | minus: 1 -%}{%- assign prev = sp[prev_i] -%}<a href="{{ prev.url | relative_url }}">← 上一篇：{{ prev.title }}</a>{%- endif -%}
+    {%- assign nxt_i = cur | plus: 1 -%}
+    {%- if nxt_i < sp.size -%}{%- assign nxt = sp[nxt_i] -%}{% if cur > 0 %}<br>{% endif %}<a href="{{ nxt.url | relative_url }}">下一篇：{{ nxt.title }} →</a>{%- endif -%}
+  </p>
+  <details>
+    <summary>展開本系列全部 {{ sp.size }} 篇</summary>
+    <ol>
+    {%- for p in sp -%}
+      <li>{% if p.url == page.url %}<strong>{{ p.title }}</strong>（本篇）{% else %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% endif %}</li>
+    {%- endfor -%}
+    </ol>
+  </details>
+  <p class="series-nav-all"><a href="{{ '/series/' | relative_url }}">看全部系列 →</a></p>
+</nav>
+<style>
+.series-nav{border:1px solid #e8e8e8;border-left:4px solid #2a7ae2;border-radius:4px;padding:12px 16px;margin:32px 0;background:#fafafa}
+.series-nav p{margin:4px 0}.series-nav ol{margin:8px 0 4px 24px}.series-nav summary{cursor:pointer;color:#555}
+.series-nav-all{font-size:.9em}
+</style>
+{%- endif -%}

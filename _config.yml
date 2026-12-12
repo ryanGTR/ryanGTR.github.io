@@ -9,6 +9,7 @@ minima:
   social_links:
     github: ryanGTR
 header_pages:
+  - series.md
   - about.md
 show_excerpts: true
 permalink: /:year/:month/:title/

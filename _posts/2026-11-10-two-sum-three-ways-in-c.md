@@ -2,6 +2,7 @@
 layout: post
 title: "用 C 解 Two Sum 三次：暴力、雙指標、手刻雜湊表"
 date: 2026-11-10 12:00:00 +0800
+series: "用 C 練資料結構"
 tags: [c, data-structure, hash-table, leetcode]
 excerpt: "一個 Java 工程師用 C 解 Two Sum 三次：踩過的坑，比解法還多。"
 ---

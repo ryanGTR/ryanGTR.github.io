@@ -4,6 +4,7 @@ title: "AI 寫的程式已經夠安全了？我做了一場 A/B 實驗"
 date: 2026-12-12 12:00:00 +0800
 permalink: /ai-secure-coding-ab-experiment/
 hide_date: true
+series: "AI 寫程式的資安實驗"
 tags: [ai, appsec, shift-left, claude-code, asvs]
 excerpt: "同一個模型、同一份需求，一邊直接寫，一邊多走一圈資安流程。結果資安分數打平——但兩邊交出來的東西，差很多。"
 ---

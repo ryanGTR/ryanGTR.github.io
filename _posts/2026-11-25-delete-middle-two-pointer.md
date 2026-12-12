@@ -4,6 +4,7 @@ title: "在 C 裡刪中間節點：對撞法，和一個 ASan 才抓得到的坑
 date: 2026-11-25 12:00:00 +0800
 permalink: /delete-middle-two-pointer/
 hide_date: true
+series: "用 C 練資料結構"
 tags: [c, data-structure, linked-list, two-pointer, asan]
 excerpt: "白紙冷寫一個雙向串列，刪中間節點我用了兩種手法；但真正讓我學到東西的，是最後那個『測試全過、ASan 卻爆掉』的洩漏。"
 ---
