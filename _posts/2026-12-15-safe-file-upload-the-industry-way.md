@@ -71,7 +71,7 @@ magic bytes 也能偽造。在一段 PHP 前面補上 `%PDF-`，檔頭檢查就�
 
 ## 我做了什麼
 
-我做了兩層，都在筆電上、零雲端花費：
+我做了兩層，都在筆電上、零雲端花費（程式碼、測試、攻擊腳本都公開在 [ryanGTR/upload-server](https://github.com/ryanGTR/upload-server)）：
 
 - **單體版**（Java / Open Liberty）：專心把每一道關怎麼寫弄清楚——簽章票（自己手刻的預簽網址）、看內容判型別（Apache Tika 的 `detect()`，只用 `tika-core`）、圖片重畫（影像版的 CDR）、存在網站目錄外、下載強制 attachment。
 - **管線版**（docker-compose / rootless podman）：把上面那張圖真的擺出來。
